@@ -7,7 +7,7 @@
 * Roberto Fernández Diaz
 
 ## Decisions taken
-In collaboration with members of [votingSystem_I2](https://github.com/Arquisoft/VotingSystem_I2) we have discuss the desing of the database and come to an agreatment.
+In collaboration with members of [votingSystem_I2](https://github.com/Arquisoft/VotingSystem_I2) we have discuss the design of the database and come to an agreement.
 
 We have decided to separate the project in 4 main activities. 
 * Create the JPA system to count and implement the different strategies for counting the votes. 
