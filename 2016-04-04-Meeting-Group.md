@@ -1,10 +1,13 @@
 # 2016/04/04 Meeting notes
+
 ## List of participants
+
 * Fabio Martínez
 * Andrea Vega
 * Pablo Menendez
 * Roberto Fernández Diaz
 * Luis Emilio Velasco
+
 ## Decisions taken
 The work will be divided by modules:
 * Results web view will be developed by [Roberto Fernandez](https://github.com/robertofd1995) and [Andrea Vega](https://github.com/vegaandre)
