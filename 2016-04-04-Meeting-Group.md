@@ -15,6 +15,6 @@ The work will be divided by modules:
 * VotesDatabase will be developed by [Fabio Martinez](https://github.com/fabiomartinezgonzalez)
 * VoteCounting will be developed by [Luis Emilio Velasco](https://github.com/emibloque)
 
-Everything will follow BDD and TDD principles and for any further communication will be done by Slack.
+Everything will follow BDD and TDD principles and for any further communication Slack will be used.
 
 Written by: Luis Emilio Velasco
